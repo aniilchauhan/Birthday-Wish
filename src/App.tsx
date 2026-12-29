@@ -3424,7 +3424,7 @@ export default function App() {
     // Background logic
     if (config.DESIGN?.bgStyle === 'pattern') {
       root.style.setProperty('--bg-gradient', `radial-gradient(circle at 2px 2px, ${config.THEME.primary}22 1px, transparent 0)`);
-    } else if (config.DESIGN?.backgroundStyle === 'solid') {
+    } else if (config.DESIGN?.bgStyle === 'solid') {
       root.style.setProperty('--bg-gradient', 'none');
     } else {
       root.style.setProperty('--bg-gradient', `linear-gradient(135deg, ${config.THEME.background} 0%, white 100%)`);
@@ -4028,7 +4028,7 @@ export default function App() {
                   config.LAYOUT === 'minimal' ? "rounded-none" : "glass rounded-[2rem]"
                 )}
               >
-                <iframe width="1013" height="570" src="https://www.youtube.com/embed/OkpIoEC44kk" title="Tenu Sang Rakhna - Jigra | Alia Bhatt | Vedang Raina | Arijit Singh | Achint, Anumita | Varun" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <iframe width="1013" height="570" src="https://www.youtube.com/embed/OkpIoEC44kk" title="Tenu Sang Rakhna - Jigra | Alia Bhatt | Vedang Raina | Arijit Singh | Achint, Anumita | Varun" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
               </motion.div>
             </div>
           </section>
